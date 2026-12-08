@@ -154,6 +154,9 @@ class NoteCreateV1ResponseAddendaElementData(UniversalBaseModel):
         FieldMetadata(alias="INITIATING_VISIT_DATE"),
         pydantic.Field(alias="INITIATING_VISIT_DATE"),
     ] = None
+    sleep_study_date: typing_extensions.Annotated[
+        typing.Optional[str], FieldMetadata(alias="SLEEP_STUDY_DATE"), pydantic.Field(alias="SLEEP_STUDY_DATE")
+    ] = None
 
     if IS_PYDANTIC_V2:
         model_config: typing.ClassVar[pydantic.ConfigDict] = pydantic.ConfigDict(extra="allow", frozen=True)  # type: ignore # Pydantic v2
